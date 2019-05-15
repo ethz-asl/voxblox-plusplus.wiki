@@ -1,10 +1,5 @@
+Create a new voxblox_gsm workspace in 'catkin_ws'.
 ```bash
-sudo apt-get update
-sudo apt-get install -y python-wstool python-rosdep
-. /opt/ros/${ROS_DISTRO}/setup.sh
-```
-```bash
-# Create a new voxblox_gsm workspace in 'catkin_ws'.
 mkdir catkin_ws
 cd catkin_ws
 wstool init src
