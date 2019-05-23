@@ -5,21 +5,39 @@ Install ROS following the instructions at the [ROS installation page](http://wik
 
 Make sure to source your ROS _setup.bash_ script by following the instructions on the ROS installation page.
 
+### Required
+- [CMake](https://cmake.org/install/) 3.8 or later
+
 ## Install voxblox++
+In your terminal, define the installed ROS version and name of the catkin workspace to use:
+```bash
+export ROS_VERSION=kinetic # (Ubuntu 16.04: kinetic, Ubuntu 18.04: melodic)
+export CATKIN_WS=~/catkin_ws
+```
 
 If you don't have a [catkin](http://wiki.ros.org/catkin) workspace yet, create a new one:
 ```bash
-mkdir -p ~/catkin_ws/src
-cd ~/catkin_ws
+mkdir -p $CATKIN_WS/src && cd $CATKIN_WS
 catkin init
-catkin config --extend /opt/ros/kinetic --merge-devel --cmake-args -DCMAKE_CXX_STANDARD=14 -DCMAKE_BUILD_TYPE=Release
+catkin config --extend /opt/ros/$ROS_VERSION --merge-devel 
+catkin config --cmake-args -DCMAKE_CXX_STANDARD=14 -DCMAKE_BUILD_TYPE=Release
 wstool init src
 ```
 
-Clone the `voxblox_plusplus` repository with relative submodules and fetch dependencies:
+Clone the `voxblox_plusplus` repository over HTTPS (no Github account required):
 ```bash
-cd ~/catkin_ws/src
+cd $CATKIN_WS/src
 git clone --recurse-submodules git@github.com:ethz-asl/voxblox_gsm.git
+```
+
+Alternatively, clone over SSH (Github account required):
+```bash
+cd $CATKIN_WS/src
+git clone --recurse-submodules git@github.com:ethz-asl/voxblox_gsm.git
+```
+
+Automatically fetch dependencies:
+```bash
 wstool merge -t . voxblox_gsm/dependencies.rosinstall
 wstool update
 ```
