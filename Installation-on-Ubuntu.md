@@ -6,7 +6,20 @@ Install ROS following the instructions at the [ROS installation page](http://wik
 Make sure to source your ROS _setup.bash_ script by following the instructions on the ROS installation page.
 
 ### Required
+- gcc>=5.2 (required for C++14 support)
 - [CMake](https://cmake.org/install/) 3.8 or later
+- Python 2.7 (required for ROS support) 
+- protobuf>=3.0 (required for tensorflow)
+- tensorflow 
+
+## Install dependencies
+```bash
+sudo apt update
+sudo apt install python-dev python-pip
+
+sudo pip2 install 'protobuf>=3.0.0a3'
+sudo pip2 install tensorflow-gpu # If GPU is available, else tensorflow
+```
 
 ## Install voxblox++
 In your terminal, define the installed ROS version and name of the catkin workspace to use:
@@ -45,4 +58,5 @@ wstool update
 Build the voxblox++ packages:
 ```bash
 catkin build gsm_node
+catkin build depth_segmentation
 ```
