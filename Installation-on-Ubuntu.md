@@ -5,12 +5,14 @@ Install ROS following the instructions at the [ROS installation page](http://wik
 
 Make sure to source your ROS _setup.bash_ script by following the instructions on the ROS installation page.
 
-### Required
+### Requirements
 - gcc>=5.2 (required for C++14 support)
 - [CMake](https://cmake.org/install/) 3.8 or later
 - Python 2.7 (required for ROS support) 
 - protobuf>=3.0 (required for tensorflow)
-- tensorflow 
+- Numpy, skimage, scipy, Pillow, cython, h5py
+- Keras 2.0.8+
+- TensorFlow 1.3+
 
 ## Install dependencies
 ```bash
@@ -55,8 +57,8 @@ wstool merge -t . voxblox_gsm/dependencies.rosinstall
 wstool update
 ```
 
-Build the voxblox++ packages:
+Build and source the voxblox++ packages:
 ```bash
-catkin build gsm_node
-catkin build depth_segmentation
+catkin build mask_rcnn_ros depth_segmentation gsm_node
+source ../devel/setup.bash 
 ```
