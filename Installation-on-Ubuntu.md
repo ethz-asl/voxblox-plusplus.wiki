@@ -60,5 +60,5 @@ wstool update
 Build and source the voxblox++ packages:
 ```bash
 catkin build mask_rcnn_ros depth_segmentation gsm_node
-source ../devel/setup.bash 
+source ../devel/setup.bash # (bash shell: ../devel/setup.bash,  zsh shell: ../devel/setup.zsh)
 ```
