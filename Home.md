@@ -1,4 +1,4 @@
-[[/images/vpp-teaser.png|Voxblox++ teaser image]]
+<img src="https://github.com/ethz-asl/voxblox-plusplus/wiki/images/vpp-teaser.png" width="500">
 
 ## What is Voxblox++?
 Voxblox++ is a framework for building instance-level semantic maps from the RGB-D stream of a localized depth camera.
