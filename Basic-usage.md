@@ -1,6 +1,6 @@
 ## Running Voxblox++
 
-The simples way to get Voxblox++ running is trying it out on one of the two RGB-D sequences provided here.
+The simplest way to get **Voxblox++** running is trying it out on one of the two RGB-D sequences provided here.
 Start by launching the frame-wise RGB-D segmentation and the voxblox++ mapping nodes:
 ```bash
 roslaunch gsm_node semantic_instance_segmentation_and_mapping.launch
