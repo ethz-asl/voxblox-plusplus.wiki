@@ -1,3 +1,5 @@
+[[/images/vpp-teaser.png|Voxblox++ teaser image]]
+
 ## What is Voxblox++?
 Voxblox++ is a framework for building instance-level semantic maps from the RGB-D stream of a localized depth camera.
 
