@@ -1,17 +1,16 @@
 ## Running Voxblox++
 
-The simplest way to get **Voxblox++** running is trying it out on one of the two RGB-D sequences provided here.
-Start by launching the frame-wise RGB-D segmentation and the voxblox++ mapping nodes:
-```bash
-roslaunch gsm_node semantic_instance_segmentation_and_mapping.launch
-```
+The simplest way to get **Voxblox++** running is trying it out on either one of the two RGB-D sequences listed [here](https://github.com/ethz-asl/voxblox-plusplus/wiki/Sample-Datasets).
 
 ### SceneNN dataset
-
-Download the sequence 231 from the [SceneNN](http://scenenn.net/) dataset processed through [scenenn_to_rosbag](https://github.com/ethz-asl/scenenn_to_rosbag) and play the bag
+After downloading the sequence 231 from the [SceneNN](http://scenenn.net/) dataset processed through [scenenn_to_rosbag](https://github.com/ethz-asl/scenenn_to_rosbag) from [here](https://github.com/ethz-asl/voxblox-plusplus/wiki/Sample-Datasets), just run:
 
 ```bash
-roslaunch gsm_node semantic_instance_segmentation_and_mapping.launch
-rosbag play 
+roslaunch gsm_node scenenn_dataset.launch bag_file:=/path/to/scenenn_231.bag
 ```
-Edit the path to the bag in 
+
+### ASL office floor dataset
+After downloading the ASL office floor dataset from [here](https://github.com/ethz-asl/voxblox-plusplus/wiki/Sample-Datasets), just run:
+```bash
+roslaunch gsm_node asl_office_floor_dataset.launch bag_file:=/path/to/asl_office_floor.bag
+```
