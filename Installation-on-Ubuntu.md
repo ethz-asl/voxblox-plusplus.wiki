@@ -42,7 +42,7 @@ wstool init src
 Clone the `voxblox_plusplus` repository over HTTPS (no Github account required):
 ```bash
 cd $CATKIN_WS/src
-git clone --recurse-submodules git@github.com:ethz-asl/voxblox-plusplus.git
+git clone --recurse-submodules https://github.com/ethz-asl/voxblox-plusplus.git
 ```
 
 Alternatively, clone over SSH (Github account required):
