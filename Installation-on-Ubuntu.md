@@ -39,21 +39,19 @@ catkin config --cmake-args -DCMAKE_CXX_STANDARD=14 -DCMAKE_BUILD_TYPE=Release
 wstool init src
 ```
 
-Clone the `voxblox_plusplus` repository over HTTPS (no Github account required):
+Clone the `voxblox_plusplus` repository over HTTPS (no Github account required) and automatically fetch dependencies:
 ```bash
 cd $CATKIN_WS/src
 git clone --recurse-submodules https://github.com/ethz-asl/voxblox-plusplus.git
+wstool merge -t . voxblox-plusplus/voxblox-plusplus_https.rosinstall
+wstool update
 ```
 
 Alternatively, clone over SSH (Github account required):
 ```bash
 cd $CATKIN_WS/src
 git clone --recurse-submodules git@github.com:ethz-asl/voxblox-plusplus.git
-```
-
-Automatically fetch dependencies:
-```bash
-wstool merge -t . voxblox-plusplus/dependencies.rosinstall
+wstool merge -t . voxblox-plusplus/voxblox-plusplus_ssh.rosinstall
 wstool update
 ```
 
