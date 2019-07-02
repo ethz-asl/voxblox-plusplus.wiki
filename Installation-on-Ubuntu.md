@@ -17,7 +17,7 @@ Make sure to source your ROS _setup.bash_ script by following the instructions o
 ## Install dependencies
 ```bash
 sudo apt update
-sudo apt install python-dev python-pip python-wstool protobuf-compiler
+sudo apt install python-dev python-pip python-wstool protobuf-compiler autoconf
 
 sudo pip2 install 'protobuf>=3.0.0a3'
 sudo pip2 install tensorflow-gpu # If GPU is available, else tensorflow 
