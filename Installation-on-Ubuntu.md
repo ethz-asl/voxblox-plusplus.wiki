@@ -60,3 +60,10 @@ Build and source the voxblox++ packages:
 catkin build mask_rcnn_ros depth_segmentation gsm_node
 source ../devel/setup.bash # (bash shell: ../devel/setup.bash,  zsh shell: ../devel/setup.zsh)
 ```
+
+## Troubleshooting
+### Compilation freezes
+By default `catkin build` on a computer with `N` CPU cores will run `N` `make` jobs simultaneously. If compilation seems to hang forever, it might running low on RAM. Try limiting the number of parallel jobs through the `-jN` flag, i.e.
+```bash
+catkin build mask_rcnn_ros depth_segmentation gsm_node -j4
+```
