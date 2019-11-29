@@ -10,7 +10,7 @@ Make sure to source your ROS _setup.bash_ script by following the instructions o
 - [CMake](https://cmake.org/install/) 3.8 or later
 - Python 2.7 (required for ROS support) 
 - protobuf>=3.0 (required for tensorflow)
-- Numpy, skimage, scipy, Pillow, cython, h5py
+- Numpy, scikit-image, scipy, Pillow, cython, h5py
 - Keras 2.0.8+
 - TensorFlow 1.3+
 
