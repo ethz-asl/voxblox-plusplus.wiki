@@ -11,8 +11,8 @@ Make sure to source your ROS _setup.bash_ script by following the instructions o
 - Python 2.7 (required for ROS support) 
 - protobuf>=3.0 (required for tensorflow)
 - Numpy, scikit-image, scipy, Pillow, cython, h5py
-- Keras 2.0.8+
-- TensorFlow 1.3+
+- Keras>=2.0.8
+- TensorFlow>=1.3+
 
 ## Install dependencies
 ```bash
@@ -62,8 +62,17 @@ source ../devel/setup.bash # (bash shell: ../devel/setup.bash,  zsh shell: ../de
 ```
 
 ## Troubleshooting
-### Compilation freezes
+### Compilation freeze
 By default `catkin build` on a computer with `N` CPU cores will run `N` `make` jobs simultaneously. If compilation seems to hang forever, it might running low on RAM. Try limiting the number of parallel jobs through the `-jN` flag, i.e.
 ```bash
 catkin build mask_rcnn_ros depth_segmentation gsm_node -j4
 ```
+
+### Compilation fails when building the entire workspace
+Voxblox++ depends on a number of packages which, in turn, have dependencies of their own that are not necessarily dependencies of Voxblox++. For this reason, building the entire workspace can result in a failure. 
+
+Either specify to build only the Voxblox++ packages as:
+```bash
+catkin build mask_rcnn_ros depth_segmentation gsm_node
+```
+or exclude any failing package from the build by adding a `CATKIN_IGNORE` file in its folder.
