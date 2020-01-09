@@ -12,7 +12,7 @@ Make sure to source your ROS _setup.bash_ script by following the instructions o
 - protobuf>=3.0 (required for tensorflow)
 - Numpy, scikit-image, scipy, Pillow, cython, h5py
 - Keras>=2.0.8
-- TensorFlow>=1.3+
+- TensorFlow>=1.3
 
 ## Install dependencies
 ```bash
