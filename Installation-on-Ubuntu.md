@@ -10,7 +10,7 @@ Make sure to source your ROS _setup.bash_ script by following the instructions o
 - [CMake](https://cmake.org/install/) 3.8 or later
 - Python 2.7 (required for ROS support) 
 - protobuf>=3.0 (required for tensorflow)
-- Numpy, scikit-image, scipy, Pillow, cython, h5py
+- scipy, scikit-image, IPython, Numpy, Pillow, cython, h5py
 - Keras>=2.0.8
 - TensorFlow>=1.3
 
@@ -19,7 +19,7 @@ Make sure to source your ROS _setup.bash_ script by following the instructions o
 sudo apt update
 sudo apt install python-dev python-pip python-wstool protobuf-compiler dh-autoreconf
 
-pip2 install 'protobuf>=3.0.0a3' scipy scikit-image keras
+pip2 install 'protobuf>=3.0.0a3' scipy scikit-image ipython keras
 pip2 install tensorflow-gpu # If GPU is available, else tensorflow 
 ```
 
