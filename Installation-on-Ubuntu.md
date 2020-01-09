@@ -9,7 +9,7 @@ Make sure to source your ROS _setup.bash_ script by following the instructions o
 
 - Python 2.7 (required for ROS support) 
 - protobuf>=3.0 (required for tensorflow)
-- scipy, scikit-image, IPython, Numpy, Pillow, cython, h5py (required for mask_rcnn_ros)
+- scipy, scikit-image, IPython, Numpy, Pillow, cython, h5py (required for Mask R-CNN)
 - Keras>=2.0.8
 - TensorFlow>=1.3
 
