@@ -6,13 +6,16 @@ Install ROS following the instructions at the [ROS installation page](http://wik
 Make sure to source your ROS _setup.bash_ script by following the instructions on the ROS installation page.
 
 ### Requirements
-- gcc>=5.2 (required for C++14 support)
-- [CMake](https://cmake.org/install/) 3.8 or later
+
 - Python 2.7 (required for ROS support) 
 - protobuf>=3.0 (required for tensorflow)
 - scipy, scikit-image, IPython, Numpy, Pillow, cython, h5py
 - Keras>=2.0.8
 - TensorFlow>=1.3
+
+#### For bounding box computation with approxmvbb_catkin
+- gcc>=5.2 (required for C++14 support)
+- [CMake](https://cmake.org/install/) 3.8 or later (required for AddressSanitizer)
 
 ## Install dependencies
 ```bash
