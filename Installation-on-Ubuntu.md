@@ -65,12 +65,12 @@ source ../devel/setup.bash # (bash shell: ../devel/setup.bash,  zsh shell: ../de
 ```
 
 ## Troubleshooting
-### Compilation freeze (see https://github.com/ethz-asl/voxblox-plusplus/issues/60)
-By default `catkin build` on a computer with `N` CPU cores will run `N` `make` jobs simultaneously. If compilation seems to hang forever, it might running low on RAM. Try limiting the number of maximum parallel build jobs through the `-jN` flag to a value way lower than your CPU count, i.e.
+### Compilation freeze (see [this issue](https://github.com/ethz-asl/voxblox-plusplus/issues/60))
+By default `catkin build` on a computer with `N` CPU cores will run `N` `make` jobs simultaneously. If compilation seems to hang forever, it might be running low on RAM. Try limiting the number of maximum parallel build jobs through the `-jN` flag to a value way lower than your CPU count, i.e.
 ```bash
 catkin build mask_rcnn_ros depth_segmentation gsm_node -j4
 ```
-You can go as far as setting the maximum number of parallel build jobs and max load to `1`:
+You can go as far as limiting the maximum number of parallel build jobs and max load to `1`:
 ```bash
 catkin build mask_rcnn_ros depth_segmentation gsm_node -j1 -l1
 ```
