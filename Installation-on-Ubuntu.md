@@ -70,7 +70,7 @@ By default `catkin build` on a computer with `N` CPU cores will run `N` `make` j
 ```bash
 catkin build mask_rcnn_ros depth_segmentation gsm_node -j4
 ```
-You can go as far as limiting the maximum number of parallel build jobs and max load to `1`:
+If it still freezes at compilation time, you can go as far as limiting the maximum number of parallel build jobs and max load to `1`:
 ```bash
 catkin build mask_rcnn_ros depth_segmentation gsm_node -j1 -l1
 ```
