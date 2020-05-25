@@ -1,5 +1,12 @@
-## Services
+## Published topics
 
+* **`mesh`** 
+
+    [_voxblox_msgs::MeshBlock_]
+
+    A colored mesh of the reconstructed volumetric object-level map that can be visualized in RViz, with each color encoding a different object instance. The topic is only advertised if the parameter `publishers/publish_scene_mesh` is set to `true`. The update rate is controlled by the `update_mesh_every_n_sec` parameter. 
+
+## Services
 
 * **`get_map`** 
 
