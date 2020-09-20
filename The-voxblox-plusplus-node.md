@@ -20,7 +20,7 @@
 
     [Request type: _empty_, Response type: _empty_]
 
-    Generates a colored mesh from the reconstructed 3D object-level map, with colors encoding the different objects in the scene. If the node parameter `publishers/publish_scene_mesh` is set to `true`, the generated mesh will be published on the `/mesh` topic. The mesh will be also saved as a PLY file in the .ros folder in your home directory under the filename "merged_" + the value specified in the node parameter `meshing/mesh_filename`. Note that, if the parameter `meshing/mesh_filename` is set to "" (empty string), the PLY file will not be stored. 
+    Generates a colored mesh from the reconstructed 3D object-level map, with colors encoding the different objects in the scene. If the node parameter `publishers/publish_scene_mesh` is set to `true`, the generated mesh will be published on the `/gsm_node/mesh` topic. The mesh will be also saved as a PLY file in the .ros folder in your home directory under the filename "merged_" + the value specified in the node parameter `meshing/mesh_filename`. Note that, if the parameter `meshing/mesh_filename` is set to "" (empty string), the PLY file will not be stored. 
 
     If the node parameter `debug/multiple_visualizers` is set to `true`, the service will additionally generate and save to file the following three meshes: (i) a color mesh encoding the different geometric-only segments, (ii) a color mesh encoding the different instances of the semantically recognized segments, and (iii) a color mesh encoding the semantic class of the semantically recognized segments. The filenames of the three meshes are prefixed, respectively, with "label_", "instance_", and "semantic_".
 
